@@ -1,0 +1,13 @@
+{
+  "name": "neuralprep",
+  "version": "1.0.0",
+  "description": "AI & Data Science Tri-Domain Placement Preparation Platform",
+  "scripts": {
+    "dev": "npx serve public",
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve public"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
